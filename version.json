@@ -1,5 +1,5 @@
 {
-  "version": "3.1.4",
+  "version": "3.1.5",
   "url": "https://github.com/Kelckye/QuickLauncher/releases/latest/download/QuickLauncher.exe",
-  "notes": "v3.1.4\n1. 修复了重大BUG\n2. 重构截图工具功能\n3. 对齐了设置页的UI"
+  "notes": "v3.1.5\n1. 视频编辑界面新更新缩略图预览"
 }
