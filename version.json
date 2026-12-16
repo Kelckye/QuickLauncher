@@ -1,5 +1,5 @@
 {
-  "version": "3.1.6",
+  "version": "3.2.0",
   "url": "https://github.com/Kelckye/QuickLauncher/releases/latest/download/QuickLauncher.exe",
-  "notes": "v3.1.6\n1. 新增软件引导功能，让配置软件变得方便"
+  "notes": "v3.2.0\n1. QL浏览器页面大更新，支持多开标签页以及收藏网页\n2. 主要对软件底层代码进行优化，修复了一些细节\n\n强烈建议用户手动删除之前的缓存以及配置文件\n删除前请保存好现有设置"
 }
